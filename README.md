@@ -1,27 +1,25 @@
-### Hi, I'm Maria
+Студентка МГТУ им. Н.Э. Баумана, биомедицинская техника.
+Занимаюсь распознаванием лиц и биометрией, и прежде всего одним вопросом:
+**как измерить, что система распознавания действительно работает?**
 
-Biomedical engineering student at Bauman Moscow State Technical University.
-I work on face recognition and biometrics, and mostly on one question:
-**how do you measure whether a recognition system actually works?**
+- Практика по биометрии (лето 2026): оценивала коммерческую систему распознавания лиц.
+  FAR/FRR и EER, выбор порога под разные сценарии, устойчивость к дефектам изображения.
+- Интересы: компьютерное зрение и ML-разработка с продуктовым уклоном, системный анализ.
 
-- Biometrics internship (summer 2026): evaluated a commercial face recognition system,
-  FAR/FRR and EER, threshold choice for different scenarios, robustness to image defects.
-- Interested in computer vision / ML engineering with a product angle, and in systems analysis.
-
-#### Featured project
+#### Главный проект
 
 **[face-verification-benchmark](https://github.com/marrxse/face-verification-benchmark)**:
-reproducible evaluation of face verification with confidence intervals, not single numbers.
+воспроизводимая оценка верификации лиц с доверительными интервалами, а не одной цифрой.
 
-- ArcFace (InsightFace `buffalo_l`) on LFW: 10-fold accuracy **99.82 % ± 0.19** (published 99.83 %), EER 0.30 %.
-- 16 image defects on 6000 pairs: only 3 raise EER significantly (paired bootstrap).
-  Strong sensor noise mainly breaks face *detection*: counting lost pairs, FRR grows from 0.67 % to 5.13 %.
+- ArcFace (InsightFace `buffalo_l`) на LFW: точность по 10 фолдам **99.82 % ± 0.19** (опубликовано 99.83 %), EER 0.30 %.
+- 16 дефектов изображения на 6000 парах: значимо повышают EER только 3 (парный бутстрэп).
+  Сильный шум сенсора в основном мешает *найти лицо*: с учётом потерянных пар FRR растёт с 0.67 % до 5.13 %.
 
-#### Next
+#### Дальше
 
-- FAR growth with gallery size (1:N identification)
-- Liveness and presentation-attack detection
+- Рост FAR с размером картотеки (идентификация 1:N)
+- Обнаружение атак подделки лица (liveness)
 
-#### Stack
+#### Инструменты
 
 Python · NumPy · InsightFace · ONNX Runtime · Matplotlib · pytest · Hypothesis · GitHub Actions
