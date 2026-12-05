@@ -26,4 +26,4 @@
 
 #### Инструменты
 
-Python, NumPy, InsightFace, ONNX Runtime, pytest, GitHub Actions.
+Python, NumPy, InsightFace, ONNX Runtime, MediaPipe, Whisper, Ollama, Docker, pytest, GitHub Actions.
